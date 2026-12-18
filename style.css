@@ -1,0 +1,11 @@
+img {
+	width: 300px;
+}
+
+body {
+	text-align: center;
+	font-family: fantasy;
+	background-color: rgb(218, 155, 243);
+	border-image: 10cm;
+	border-color: black;
+}
